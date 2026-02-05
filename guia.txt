@@ -1,0 +1,26 @@
+php artisan make:model nombre -m
+ahi no se hace nada pero
+se modifica la migracion que se crea
+de ahi php artisan make:controller nombre
+y ahi se coloca la extraccion de la base de datos
+se puede hacer con
+$productos = Producto::all() //extrae todos los registros de la base de datos
+y return view('productos.index', compact('productos')); //retorna la vista index en la carpeta productos con el objeto productos con los registros
+Truco de Laravel: si escriben el comando "php artisan make:model Student -m --resource", esto creará un modelo, una migración y un controlador. El controlador ya vendrá con los métodos index, create, store, show, edit, update y destroy. Solo hará falta que adapten estos métodos a sus necesidades
+para crear un proyecto con laravel
+composer create-project laravel/laravel nombre
+para hacerlo api hay que ejecutar el comando php artisan install:api
+cuando modificamos el archivo api en routes
+hacemos una migracion usando el comando
+php artisan make:migration nombre(create_students_table)
+php artisan migrate
+php artisan make:model Student (siempre con la primer letra mayuscula)
+php artisan make:controller studentController
+en los headers de postman
+
+Accept: application/json
+Content-Type: application/json
+comando para crear app con react
+npx create-react-app
+npm start
+https://www.youtube.com/watch?v=CF_lbDaSo48
